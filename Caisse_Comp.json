@@ -1,0 +1,189 @@
+[
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1530,
+        "Id_Racc_AC": 4,
+        "Id_Racc_Cond": 19,
+        "Id_Racc_Recup": 3,
+        "Largeur": 900,
+        "Longeur": 1460,
+        "Nom": "ASD.4 K1",
+        "id": 1
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1700,
+        "Id_Racc_AC": 5,
+        "Id_Racc_Cond": 19,
+        "Id_Racc_Recup": 3,
+        "Largeur": 1030,
+        "Longeur": 1590,
+        "Nom": "BSD.4 K1",
+        "id": 2
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1900,
+        "Id_Racc_AC": 6,
+        "Id_Racc_Cond": 19,
+        "Id_Racc_Recup": 4,
+        "Largeur": 1110,
+        "Longeur": 1760,
+        "Nom": "CSD.5 K1",
+        "id": 3
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1900,
+        "Id_Racc_AC": 6,
+        "Id_Racc_Cond": 19,
+        "Id_Racc_Recup": 4,
+        "Largeur": 1100,
+        "Longeur": 1790,
+        "Nom": "CSD.6 K1",
+        "id": 4
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1950,
+        "Id_Racc_AC": 6,
+        "Id_Racc_Cond": 19,
+        "Id_Racc_Recup": 4,
+        "Largeur": 1290,
+        "Longeur": 2110,
+        "Nom": "CSDX.5 K1",
+        "id": 5
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1900,
+        "Id_Racc_AC": 6,
+        "Id_Racc_Cond": 19,
+        "Id_Racc_Recup": 4,
+        "Largeur": 1110,
+        "Longeur": 1760,
+        "Nom": "CSD.5 SFC K1",
+        "id": 6
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1900,
+        "Id_Racc_AC": 6,
+        "Id_Racc_Cond": 19,
+        "Id_Racc_Recup": 4,
+        "Largeur": 1100,
+        "Longeur": 1840,
+        "Nom": "CSD.6 SFC K1",
+        "id": 7
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1950,
+        "Id_Racc_AC": 6,
+        "Id_Racc_Cond": 19,
+        "Id_Racc_Recup": 4,
+        "Largeur": 1280,
+        "Longeur": 2100,
+        "Nom": "CSDX.6 K1",
+        "id": 8
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 2150,
+        "Id_Racc_AC": 10,
+        "Id_Racc_Cond": 1,
+        "Id_Racc_Recup": 21,
+        "Largeur": 1730,
+        "Longeur": 2450,
+        "Nom": "DSD.3 K1",
+        "id": 9
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 2140,
+        "Id_Racc_AC": 11,
+        "Id_Racc_Cond": 1,
+        "Id_Racc_Recup": 21,
+        "Largeur": 1910,
+        "Longeur": 2690,
+        "Nom": "DSDX.3 K1",
+        "id": 10
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1050,
+        "Id_Racc_AC": 2,
+        "Id_Racc_Cond": 1,
+        "Id_Racc_Recup": 0,
+        "Largeur": 630,
+        "Longeur": 667,
+        "Nom": "Frame 1",
+        "id": 11
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1202,
+        "Id_Racc_AC": 3,
+        "Id_Racc_Cond": 1,
+        "Id_Racc_Recup": 1,
+        "Largeur": 698,
+        "Longeur": 787,
+        "Nom": "Frame 2",
+        "id": 12
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1612,
+        "Id_Racc_AC": 4,
+        "Id_Racc_Cond": 1,
+        "Id_Racc_Recup": 1,
+        "Largeur": 880,
+        "Longeur": 1345,
+        "Nom": "Frame 2+",
+        "id": 13
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1659,
+        "Id_Racc_AC": 5,
+        "Id_Racc_Cond": 404,
+        "Id_Racc_Recup": 2,
+        "Largeur": 920,
+        "Longeur": 1722,
+        "Nom": "Frame 3",
+        "id": 14
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 1857,
+        "Id_Racc_AC": 6,
+        "Id_Racc_Cond": 404,
+        "Id_Racc_Recup": 2,
+        "Largeur": 1138,
+        "Longeur": 1958,
+        "Nom": "Frame 4",
+        "id": 15
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 2039,
+        "Id_Racc_AC": 7,
+        "Id_Racc_Cond": 4,
+        "Id_Racc_Recup": 1,
+        "Largeur": 1368,
+        "Longeur": 2337,
+        "Nom": "Frame 5",
+        "id": 16
+    },
+    {
+        "DateMàJ": "24/09/25",
+        "Hauteur": 2193,
+        "Id_Racc_AC": 11,
+        "Id_Racc_Cond": 5,
+        "Id_Racc_Recup": 19,
+        "Largeur": 2111,
+        "Longeur": 2949,
+        "Nom": "Frame 6 V3",
+        "id": 17
+    }
+]
